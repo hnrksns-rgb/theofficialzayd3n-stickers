@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="TheOfficialZayd3n sticker store!"
+    />
+    <title>TheOfficialZayd3n Sticker Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>THE OFFICIALZAYD3N STICKER STORE IS HERE</span>
+      <span class="announcement-divider">✳</span>
+      <span>Use code ZAYD3N10 at checkout for 10% off</span>
+    </div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="TheOfficialZayd3n Sticker Store home">THEOFFICIAL<span>ZAYD3N</span><i>®</i></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#shop">Shop all</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search-toggle" aria-label="Search products" title="Search">⌕</button>
+        <button class="bag-button" id="open-cart" aria-label="Open shopping bag">
+          Bag <span class="bag-count" id="bag-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> THE OFFICIALZAYD3N STICKER STORE</div>
+          <h1 id="hero-title">FOR THE<br />ZAYD3N <span>CREW.</span></h1>
+          <p>Stream ends but the vibe stays with the official Zayd3n stickers!</p>
+          <a class="button button-dark" href="#shop">Shop the drop <span aria-hidden="true">↗</span></a>
+          <div class="hero-note"><span>01 / 03</span><span class="note-line"></span><span>THE STICKER PACK</span></div>
+        </div>
+        <div class="hero-art">
+        <img src="images/OFFICIAL ZAYD3N.png"
+        alt="TheOfficialZayd3n Sticker Store hero image" loading="lazy" />
+          <div class="hero-sticker"><span>MADE FOR<br />THE FANS</span><b>✳</b></div>
+          <div class="hero-image-label">DROP 001 <span>—</span> 2026</div>
+        </div>
+        <div class="hero-side-label">THEOFFICIALZAYD3N · LIVE EVERY DAY</div>
+      </section>
+
+      <section class="ticker" aria-label="Collection note">
+        <div class="ticker-track">
+          <span>FOR THE ZAYD3N CREW</span><b>✳</b><span>STICK WITH US</span><b>✳</b>
+          <span>FOR THE ZAYD3N CREW</span><b>✳</b><span>STICK WITH US</span><b>✳</b>
+        </div>
+      </section>
+
+      <section class="shop-section section-wrap" id="shop">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">THE FIRST DROP · LIMITED RUN</div>
+            <h2>Stick with<span> The Zayd3n Crew</span></h2>
+          </div>
+          <p>Designed to stick with the Zayd3n Crew.</p>
+        </div>
+        <div class="shop-toolbar">
+          <div class="filter-list" role="group" aria-label="Filter products">
+            <button class="filter-button active" data-filter="all">Everything <span>03</span></button>
+          </div>
+          <label class="sort-label" for="sort-products">Sort by
+            <select id="sort-products">
+              <option value="featured">Featured</option>
+              <option value="low">Price: low to high</option>
+              <option value="high">Price: high to low</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <article class="product-card" data-category="apparel" data-price="58" data-name="Legal Stuff">
+            <div class="product-image image-hoodie">
+              <img src="images/legal.png" alt="Legal Zayd3n" loading="lazy" />
+              <span class="product-tag">LIMITED TIME</span>
+              <button class="quick-add" data-name="Legal Stuff" data-price="2.99" aria-label="Add Legal Stuff to bag">＋</button>
+            </div>
+            <div class="product-info"><div><h3>Legal Stuff</h3><p>Legal Stuff Sticker</p></div><strong>$2.99</strong></div>
+          </article>
+          <article class="product-card" data-category="apparel" data-price="32" data-name="Rich Zayd3n">
+            <div class="product-image image-tee">
+              <img src="images/rich.png" alt="Rich Zayd3n" loading="lazy" />
+              <span class="product-tag tag-new">JUST DROPPED</span>
+              <button class="quick-add" data-name="Rich Zayd3n" data-price="2.99" aria-label="Add Rich Zayd3n to bag">＋</button>
+            </div>
+            <div class="product-info"><div><h3>Rich Zayd3n</h3><p>Rich Zayd3n Sticker</p></div><strong>$2.99</strong></div>
+          </article>
+          <article class="product-card" data-category="accessories" data-price="2.99" data-name="Zrinking">
+            <div class="product-image image-cap">
+              <img src="images/Zrinking.png" />
+              <span class="product-tag tag-limited">MOST POPULAR</span>
+              <button class="quick-add" data-name="Zrinking" data-price="2.99" aria-label="Add Zrinking to bag">＋</button>
+            </div>
+            <div class="product-info"><div><h3>Zrinking Zayd3n</h3><p>Zrinking Zayd3n Sticker</p></div><strong>$2.99</strong></div>
+          </article>
+          <article class="product-card" data-category="accessories" data-price="5.99" data-name="VALUE PACK">
+            <div class="product-image image-tote">
+              <img src="images/OFFICIAL ZAYD3N VALUE PACK.png" />
+              <span class="product-tag tag-restock">THE VALUE PACK</span>
+              <button class="quick-add" data-name="VALUE PACK" data-price="5.99" aria-label="Add VALUE PACK to bag">＋</button>
+            </div>
+            <div class="product-info"><div><h3>VALUE PACK</h3><p>OFFICIAL ZAYD3N VALUE PACK</p></div><strong>$5.99</strong></div>
+          </article>
+        </div>
+        <div class="shop-footer"><span>THAT'S THE WHOLE DROP. FOR NOW.</span><a href="#community">Get drop alerts <span aria-hidden="true">↗</span></a></div>
+      </section>
+
+      <section class="community-section" id="community">
+        <div class="community-icon">✳</div>
+        <div class="eyebrow">GOOD EMAILS. ZERO SPAM.</div>
+        <h2>Get in on the <span>next drop.</span></h2>
+        <p>First dibs, and the occasional very important meme.</p>
+        <form class="signup-form" id="signup-form">
+          <label class="visually-hidden" for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="Your email address" required />
+          <button type="submit" aria-label="Sign up for drop updates">Count me in <span aria-hidden="true">↗</span></button>
+        </form>
+        <div class="signup-message" id="signup-message" aria-live="polite"></div>
+        <small>By subscribing, you agree to emails that will never come, this is a fake site lol.</small>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#">THEOFFICIALZAYD3N<span>CREW</span></a>
+      <div class="footer-links"><a href="#shop">Shop</a><a href="mailto:hello@theofficialzayd3n.example">Contact</a></div>
+      <span class="copyright">© <span id="year"></span> THEOFFICIALZAYD3N · WEBSITE BY ShallowTheBat</span>
+    </footer>
+
+    <div class="cart-backdrop" id="cart-backdrop"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
+      <div class="cart-header"><div><span class="eyebrow">YOUR STICKERS</span><h2>Your bag <span id="cart-item-count">(0)</span></h2></div><button class="close-cart" id="close-cart" aria-label="Close shopping bag">×</button></div>
+      <div class="cart-items" id="cart-items"><div class="empty-cart">Your bag's looking a little lonely.<br /><a href="#shop" id="continue-shopping">Find it a friend ↗</a></div></div>
+      <div class="cart-bottom">
+        <div class="shipping-note" id="shipping-note">You're $2.99 away from free shipping.</div>
+        <div class="cart-subtotal"><span>Subtotal</span><strong id="cart-subtotal">$0</strong></div>
+        <button class="button button-dark checkout-button" id="checkout-button">Sorry this is all fake there aren't any stickers<span aria-hidden="true">↗</span></button>
+        <p>Shipping and taxes calculated at checkout.</p>
+      </div>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite">Added to your bag ✳</div>
+  </body>
+</html>
