@@ -20,9 +20,9 @@ function renderCart() {
   bagCount.textContent = quantity;
   cartItemCount.textContent = `(${quantity})`;
   cartSubtotal.textContent = formatPrice(subtotal);
-  shippingNote.textContent = subtotal >= 75
+  shippingNote.textContent = subtotal >= 2.99
     ? "You've unlocked free shipping. Nice."
-    : `You're ${formatPrice(75 - subtotal)} away from free shipping.`;
+    : `You're ${formatPrice(2.99 - subtotal)} away from free shipping.`;
 
   if (items.length === 0) {
     cartItems.innerHTML = `<div class="empty-cart">Your bag's looking a little lonely.<br /><a href="#shop" id="continue-shopping">Find it a friend ↗</a></div>`;
